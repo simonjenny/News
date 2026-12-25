@@ -2,6 +2,8 @@
 
 **News** ist eine kleine Vue 3 Web-App, die mehrere RSS-Feeds bündelt und als modernes Newsboard darstellt.
 
+![Nyusu: Icon mit stilisierter News-Karte](docs/social-preview.png)
+
 ## Was die App macht
 
 - Lädt News aus mehreren RSS-Feeds über eine Proxy-API
@@ -103,3 +105,7 @@ Dieses Repository enthält Instruktionsdateien für KI-gestützte Entwicklungsto
 | `CLAUDE.md` | Anthropic Claude Code |
 | `.cursorrules` | Cursor AI |
 | `.github/copilot-instructions.md` | GitHub Copilot |
+
+## Lizenz
+
+Alle Rechte vorbehalten, siehe [LICENSE](LICENSE).
