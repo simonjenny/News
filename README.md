@@ -2,7 +2,7 @@
 
 **News** ist eine kleine Vue 3 Web-App, die mehrere RSS-Feeds bündelt und als modernes Newsboard darstellt.
 
-![Nyusu: Icon mit stilisierter News-Karte](docs/social-preview.png)
+![Nyusu: Newsboard mit Meldungen mehrerer Feeds](docs/social-preview.png)
 
 ## Was die App macht
 
